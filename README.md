@@ -194,7 +194,7 @@ ZAI_BASE_URL="https://open.bigmodel.cn/api/paas/v4/"
 
 <div align="center">
 
-**Developed with ❤️ by Team asyncRifters_09**
+**Developed with ❤️ by Team AsyncRifters_09**
 *Creating Smarter Grids for a Sustainable Future*
 
 </div>
